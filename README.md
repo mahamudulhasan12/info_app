@@ -1,6 +1,6 @@
 # data_sheet
 
-The Simple Data base desing in flutter . First Name , Last Name , City , Costomer ID ect .
+The Simple Data Collection App desing in flutter . First Name , Last Name , City , Costomer ID ect .
 
 ## Getting Started
 
@@ -16,3 +16,4 @@ For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
 # info_app
+
